@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c0f">
+  <meta name="description" content="Mount Launcher — a Minecraft: Java Edition launcher for Android.">
+  <meta property="og:title" content="Mount Launcher">
+  <meta property="og:description" content="Mount Launcher — Minecraft: Java Edition on Android.">
+  <title>Mount Launcher</title>
+  <link rel="icon" href="assets/mount-launcher-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="brand">
+      <img class="brand-mark" src="assets/mount-launcher-logo.png" alt="Mount Launcher logo">
+      <div class="brand-name">Mount <span>Launcher</span></div>
+    </header>
+
+    <section class="layout">
+      <aside class="sidebar">
+        <div class="eyebrow">MINECRAFT • ANDROID</div>
+        <h1>Play beyond<br><span>the ordinary.</span></h1>
+        <p class="intro">A community-driven Minecraft: Java Edition launcher for Android, built for players who want their worlds in their pocket.</p>
+        <nav class="primary-links" aria-label="Main links">
+          <a class="button button-primary" href="https://github.com/morwanigamer66-ux/Amethyst-Android">⌘ &nbsp; Source code <span>↗</span></a>
+          <a class="button" href="https://github.com/morwanigamer66-ux/Amethyst-Android/actions">Builds &amp; Actions <span>↗</span></a>
+          <a class="button" href="https://github.com/morwanigamer66-ux/Amethyst-Android/releases">Releases <span>↗</span></a>
+        </nav>
+        <div class="social">
+          <div class="eyebrow">FIND THE PROJECT</div>
+          <div class="social-row">
+            <a href="https://github.com/morwanigamer66-ux" aria-label="GitHub">GitHub ↗</a>
+            <a href="https://github.com/morwanigamer66-ux/Amethyst-Android" aria-label="Repository">Repository ↗</a>
+          </div>
+        </div>
+      </aside>
+
+      <section class="content-card">
+        <div class="tabs" role="tablist" aria-label="Website sections">
+          <button class="tab active" data-tab="about" role="tab" aria-selected="true">About</button>
+          <button class="tab" data-tab="launcher" role="tab" aria-selected="false">Launcher</button>
+          <button class="tab" data-tab="project" role="tab" aria-selected="false">Project</button>
+        </div>
+
+        <article class="panel active" id="about" role="tabpanel">
+          <div class="section-label">01 / ABOUT</div>
+          <h2>Welcome to <span>Mount Launcher.</span></h2>
+          <p>Mount Launcher is a Minecraft: Java Edition launcher project for Android. Explore the project, follow development, and check the latest available builds.</p>
+          <div class="notice"><span class="status-dot"></span><div><strong>Built for the community</strong><small>Open-source development • Android • Minecraft Java</small></div></div>
+        </article>
+
+        <article class="panel" id="launcher" role="tabpanel" hidden>
+          <div class="section-label">02 / THE LAUNCHER</div>
+          <h2>Meet <span>Mount Launcher.</span></h2>
+          <p>Mount Launcher is a Minecraft: Java Edition launcher project for Android. Check the source repository and release notes for current build details and supported features.</p>
+          <div class="feature-grid">
+            <div class="feature"><b>Java Edition</b><small>Play Minecraft Java on Android.</small></div>
+            <div class="feature"><b>Mod support</b><small>Forge and Fabric support is part of the upstream project.</small></div>
+            <div class="feature"><b>Open source</b><small>Explore the code and follow development.</small></div>
+            <div class="feature"><b>Community-led</b><small>Built and improved in the open.</small></div>
+          </div>
+          <p class="fine-print">Feature availability can vary by build and device. Check the repository and release notes for the current status.</p>
+        </article>
+
+        <article class="panel" id="project" role="tabpanel" hidden>
+          <div class="section-label">03 / PROJECT LINKS</div>
+          <h2>Follow the <span>development.</span></h2>
+          <p>Get the source, check automated build results, and follow changes as the launcher evolves.</p>
+          <div class="link-list">
+            <a href="https://github.com/morwanigamer66-ux/Amethyst-Android"><span><b>Source repository</b><small>Browse code and contribute</small></span><i>↗</i></a>
+            <a href="https://github.com/morwanigamer66-ux/Amethyst-Android/actions"><span><b>Build logs &amp; errors</b><small>GitHub Actions workflow runs</small></span><i>↗</i></a>
+            <a href="https://github.com/morwanigamer66-ux/Amethyst-Android/releases"><span><b>Releases</b><small>Published project builds</small></span><i>↗</i></a>
+          </div>
+        </article>
+        <footer class="card-footer"><span>MOUNT LAUNCHER</span><span>Developed by FurrySensei ✦</span></footer>
+      </section>
+    </section>
+    <footer class="site-footer">© <span id="year"></span> Mount Launcher <span class="separator">•</span> Powered by GitHub Pages</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
